@@ -1,0 +1,15 @@
+title: ERP and point of sale platform
+summary: Many businesses run sales, payments and reports on one platform, and the reports stay fast under heavy load.
+description: Led development of a shared ERP and POS platform that takes writes from 100+ retail terminals at once. Brought MySQL reports down from minutes to seconds, built split payments and subscriptions on Stripe Connect, added AI stock forecasting and automated releases with Docker and GitHub Actions.
+confidential: true
+featured: true
+order: 3
+metrics:
+  - value: Seconds
+    label: report generation, down from minutes
+  - value: 10k+
+    label: records processed every day
+  - value: 100+
+    label: terminals on one platform
+tags: ["Laravel", "MySQL", "Redis", "Stripe Connect", "AI forecasting"]
+date: "2024"

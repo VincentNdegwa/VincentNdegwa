@@ -3,28 +3,29 @@
 import type { IndexCollectionItem } from '@nuxt/content'
 
 defineProps<{
-  page: IndexCollectionItem
+  id: string
+  story: IndexCollectionItem['work']
 }>()
 </script>
 
 <template>
   <section
-    id="platform"
-    class="section"
-    aria-labelledby="platform-h"
+    :id="id"
+    class="section story"
+    :aria-labelledby="`${id}-h`"
   >
     <div class="wrap">
       <div class="grid">
         <div class="span-5 stack-5">
-          <h2 id="platform-h">
-            {{ page.platform.title }}
+          <h2 :id="`${id}-h`">
+            {{ story.title }}
           </h2>
           <p class="t-lead">
-            {{ page.platform.description }}
+            {{ story.description }}
           </p>
           <ul class="rows">
             <li
-              v-for="fact in page.platform.facts"
+              v-for="fact in story.facts"
               :key="fact.label"
             >
               <span class="rows__name">{{ fact.label }}</span>
@@ -34,15 +35,17 @@ defineProps<{
           <p>
             <a
               class="link"
-              :href="page.platform.link.to"
-            >{{ page.platform.link.label }}</a>
+              :href="story.link.to"
+              :target="story.link.to.startsWith('http') ? '_blank' : undefined"
+              :rel="story.link.to.startsWith('http') ? 'noopener' : undefined"
+            >{{ story.link.label }}</a>
           </p>
         </div>
         <div class="frame frame--split span-6 start-7">
           <div
             class="dg"
             data-dg-still
-            :data-diagram="JSON.stringify(page.platform.diagram)"
+            :data-diagram="JSON.stringify(story.diagram)"
           />
         </div>
       </div>

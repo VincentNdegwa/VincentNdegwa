@@ -1,37 +1,34 @@
 title: About
-description: A software and AI engineer who builds scalable software applications and AI products for teams and clients worldwide.
+description: I build AI agents, automate manual work and engineer the software behind both.
 seo:
-  title: About Vincent Ndegwa, Software and AI Engineer
-  description: About Vincent Ndegwa, a software and AI engineer with six years of experience building scalable platforms, payment systems and production AI features.
+  title: About Vincent Ndegwa, AI, Automation and Software Engineer
+  description: Vincent Ndegwa is an AI, automation and software engineer with six years of experience building production software.
 content: |
-  I'm **Vincent Ndegwa**, a software and AI engineer. For six years I have built production software used by teams in retail, finance and the creator economy, and today I focus on scalable applications and the AI features that make them more useful.
+  I'm **Vincent Ndegwa**, an engineer working across AI, automation and software. Over six years I have built systems for retail, finance, construction and sales teams. Most of them started with the same problem: people spending hours on work a computer could do.
 
-  My backend work spans **PHP (Laravel)**, **Node.js (NestJS and Express)** and **Python (FastAPI and Django)**. On the frontend I build with **Vue (Nuxt)** and **React (Next.js)**. Much of my work is turning slow, tangled systems into fast, dependable services: tuning databases, introducing queues and caches, and shipping APIs that hold up at scale.
+  ### AI engineering
 
-  At Paysoko Systems I lead engineering on a multi-tenant ERP and POS platform, from high-volume MySQL reporting to **Stripe** and **Stripe Connect** flows for split payments and subscriptions.
+  I build assistants and agents that read documents, sort requests and draft replies. They answer from sources the team has approved, and a person makes the final decision. I work with **Azure AI Foundry**, **OpenAI**, **Anthropic** and **LangChain**, and I run local models with **Ollama**.
 
-  ### The AI thread
+  ### AI automation
 
-  I studied for an **MSc in Artificial Intelligence** at the Open University of Kenya. My AI work covers NLP pipelines, LLM orchestration, retrieval-augmented generation and predictive analytics, always applied to real business workflows.
+  I follow a manual process from start to finish, then take out the steps nobody should be doing by hand. That can be an agent, a scheduled job or a workflow that turns an accepted quote into an invoice. If a plain rule does the job, I use a plain rule.
 
-  It is practical engineering rather than experiments for their own sake: sentiment engines, recommendation systems and AI-driven automation that cut manual effort and speed up operations.
+  ### Software engineering
 
-  ### How I build
+  AI is only as useful as the system around it. On the backend I use **Python (FastAPI and Django)**, **PHP (Laravel)** and **Node.js (NestJS)**. On the frontend I use **Vue (Nuxt)** and **React (Next.js)**. I have built payment flows, reporting systems and shared platforms, and I enjoy making slow things fast.
 
-  **Clean architecture first.** Explicit service boundaries, testable modules and observability from day one. A system that performs well but cannot evolve safely is a long-term risk.
+  ### How I work
 
-  I take delivery seriously too. The systems I ship come with **Docker environments**, **CI/CD pipelines** and release practices built for distributed teams.
+  I keep the design simple enough for the next person to change. Work ships with tests, logs and automated releases, and I check that it helps after it goes live. You can see the results on the [projects](/projects) page.
 
   ### Education
 
-  - **MSc Artificial Intelligence**, Open University of Kenya (2023 - 2025)
   - **BSc Software Engineering**, Kirinyaga University
 
-  ### Beyond the terminal
+  ### Away from work
 
-  When I'm not in a codebase I'm running local LLMs with Ollama, following football, or writing notes to make sense of what I've learned.
-
-  Browse my [projects](/projects) or [book a call](https://cal.com/vincent-ndegwa). I'm always open to interesting problems.
+  I follow football, try out new local models and write [notes](/blog) about what I learn.
 images:
   - src: /personal/profile.jpeg
     alt: Portrait of Vincent Ndegwa

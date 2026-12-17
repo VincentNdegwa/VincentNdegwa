@@ -35,6 +35,19 @@ const createMetricSchema = () => z.object({
   label: z.string()
 })
 
+const createLinkSchema = () => z.object({
+  label: z.string(),
+  to: z.string()
+})
+
+// A home page section that tells one project's story beside a diagram
+const createStorySchema = () => createBaseSchema().extend({
+  facts: z.array(createMetricSchema()),
+  link: createLinkSchema(),
+  // A diagram spec for public/assets/diagrams/diagram.js
+  diagram: z.record(z.string(), z.any())
+})
+
 export default defineContentConfig({
   collections: {
     index: defineCollection({
@@ -49,16 +62,18 @@ export default defineContentConfig({
           image: createImageSchema(),
           portrait: createImageSchema()
         }),
-        work: createBaseSchema(),
-        platform: createBaseSchema().extend({
-          facts: z.array(createMetricSchema()),
-          link: z.object({
-            label: z.string(),
-            to: z.string()
-          }),
-          // A diagram spec for public/assets/diagrams/diagram.js
-          diagram: z.record(z.string(), z.any())
+        services: z.object({
+          title: z.string(),
+          items: z.array(createBaseSchema().extend({
+            image: createImageSchema(),
+            link: createLinkSchema()
+          }))
         }),
+        work: createStorySchema(),
+        crm: createBaseSchema().extend({
+          image: createImageSchema()
+        }),
+        platform: createStorySchema(),
         experience: z.object({
           title: z.string(),
           items: z.array(z.object({
@@ -70,7 +85,7 @@ export default defineContentConfig({
             })
           }))
         }),
-        tools: z.object({
+        tools: z.array(z.object({
           title: z.string(),
           items: z.array(z.object({
             name: z.string(),
@@ -78,7 +93,7 @@ export default defineContentConfig({
             icon: z.string(),
             shape: z.enum(['land', 'tall']).optional()
           }))
-        }),
+        })),
         method: z.object({
           title: z.string(),
           statement: z.string(),
@@ -104,10 +119,8 @@ export default defineContentConfig({
         summary: z.string().nonempty(),
         description: z.string().nonempty(),
         image: z.string().editor({ input: 'media' }).optional(),
-        // What the product is, beside its name on the home page
+        // Shown on the projects page when there is no image or metric
         category: z.string().optional(),
-        // Screenshot for the home page; a project needs this and a url to appear there
-        cover: z.string().editor({ input: 'media' }).optional(),
         url: z.string().optional(),
         repository: z.string().optional(),
         confidential: z.boolean().optional(),

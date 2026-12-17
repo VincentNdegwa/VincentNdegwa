@@ -27,12 +27,19 @@ html[data-type="service"].dark {
 }
 
 /* The panels keep the screenshots' own ratio, so no side of a page is cropped. */
-#work .card > .panel { flex: none; height: auto; min-height: 0; aspect-ratio: 1400 / 897; }
-#platform .frame { background: var(--surface); }
-#platform .dg * { transition: none; }
+#services .card > .panel { flex: none; height: auto; min-height: 0; aspect-ratio: 1400 / 897; }
+#services .card-link { margin-top: var(--s-4); }
+@media (min-width: 1024px) { #services .card > p { min-height: 3lh; } }
+
+/* The CRM screenshot takes what the heading leaves of the screen and shows from its top. */
+#crm .section-head { max-width: 76ch; }
+.crm-shot { flex: 1 1 0; min-height: 420px; overflow: clip; border: 1px solid var(--line); border-radius: var(--r-lg); }
+.crm-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.story .frame { background: var(--surface); }
+.story .dg * { transition: none; }
 /* The diagram stays light in dark mode: some of the real logos in it are dark navy. */
-.dark #platform .frame { --bg: #f2f4f0; --surface: #e4ebe7; --ink: #13201c; --muted: #56635f; --accent: #0e4a43; --accent-ink: #f2f4f0; --line: #d2dad6; color: #13201c; }
-.dark #platform .dg { --dg-node: #fff; --dg-ink: #13201c; --dg-shadow: 0 1px 2px rgb(0 0 0 / .05), 0 8px 18px -12px rgb(0 0 0 / .22); }
+.dark .story .frame { --bg: #f2f4f0; --surface: #e4ebe7; --ink: #13201c; --muted: #56635f; --accent: #0e4a43; --accent-ink: #f2f4f0; --line: #d2dad6; color: #13201c; }
+.dark .story .dg { --dg-node: #fff; --dg-ink: #13201c; --dg-shadow: 0 1px 2px rgb(0 0 0 / .05), 0 8px 18px -12px rgb(0 0 0 / .22); }
 
 .theme-toggle {
   display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0;
@@ -42,11 +49,16 @@ html[data-type="service"].dark {
 .theme-toggle svg { width: 20px; height: 20px; }
 .dark .theme-toggle__moon, html:not(.dark) .theme-toggle__sun { display: none; }
 
+/* The words sit at the middle of the photograph beside them. */
+@media (min-width: 1024px) { main > .hero--split .hero__text { align-self: center; } }
+
 .hero-card { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: var(--s-4); }
 .hero-card img { width: 72px; height: 72px; border-radius: var(--r-md); object-fit: cover; }
 
 /* Experience: the roles beside the tools they were done with. */
-.tool-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5) var(--s-3); margin: 0; padding: 0; list-style: none; }
+.tool-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s-4) var(--s-2); margin: 0; padding: 0; list-style: none; }
+.tool-panel { display: grid; align-content: start; gap: var(--s-5); }
+.tool-panel h3 { margin-bottom: var(--s-3); }
 .tool-grid li { display: grid; justify-items: start; align-content: start; gap: var(--s-2); }
 .tool-grid .ic-tile { --tile-bg: #fff; }
 
@@ -65,22 +77,29 @@ html[data-type="service"].dark {
 .dark .activity img { filter: invert(1) hue-rotate(180deg); }
 
 @media (min-width: 640px) and (max-width: 1023px) {
-  #work .grid { row-gap: var(--s-5); }
-  #work .grid > .card { grid-column: 1 / -1; }
-  #work .card > .panel { aspect-ratio: 1400 / 500; }
-  #platform .frame { height: 420px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-5); }
+  #services .grid { row-gap: var(--s-5); }
+  #services .grid > .card { grid-column: 1 / -1; }
+  #services .card > .panel { aspect-ratio: 1400 / 500; }
+  .story .frame { height: 420px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-5); }
   .tool-panel { margin-top: var(--s-5); }
-  .tool-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); row-gap: var(--s-4); }
+  .tool-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: var(--s-4); }
   .tool-grid .t-label { font-size: 12px; }
   .footer__legal { flex-direction: column; row-gap: var(--s-1); }
   .activity img { width: auto; height: 240px; }
 }
 
 @media (max-width: 639px) {
-  #work .card > .panel { aspect-ratio: 1400 / 720; }
+  #services { --hm: 2; }
+  #services .card > .panel { aspect-ratio: 5 / 4; }
   #experience { --hm: 2; }
-  #platform .frame { height: 400px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-4); }
+  .crm-shot { flex: none; min-height: 0; aspect-ratio: 1; }
+  .crm-shot img { object-position: 0 0; }
+  .story .frame { height: 400px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-4); }
   .tool-panel { margin-top: var(--s-5); }
+  .tool-panel { gap: var(--s-4); }
+  .tool-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  /* A phone shows the first four tools of a group, eight of the last one. */
+  .tool-panel > :not(:last-child) li:nth-child(n + 5), .tool-panel li:nth-child(n + 9) { display: none; }
   .steps-text { row-gap: var(--s-5); }
   .activity { padding: var(--s-4); }
   .activity img { width: auto; height: 160px; }

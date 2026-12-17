@@ -78,6 +78,10 @@ const year = (date: string | Date) => new Date(date).getFullYear()
             v-else
             class="flex aspect-[16/10] w-full flex-col justify-end gap-2 bg-accent p-7 text-on-accent"
           >
+            <span
+              v-if="!project.metrics?.[0] && project.category"
+              class="text-[clamp(32px,3.4vw,44px)] font-semibold leading-none tracking-[-0.02em] [font-stretch:78%]"
+            >{{ project.category }}</span>
             <template v-if="project.metrics?.[0]">
               <span class="text-[clamp(44px,5vw,64px)] font-semibold leading-none tracking-[-0.02em] [font-stretch:78%]">{{ project.metrics[0].value }}</span>
               <span class="text-[15px] opacity-85">{{ project.metrics[0].label }}</span>
@@ -103,7 +107,10 @@ const year = (date: string | Date) => new Date(date).getFullYear()
                 {{ tag }}
               </li>
             </ul>
-            <div class="mt-auto flex flex-wrap items-center gap-5 border-t border-line pt-4 text-[15px] font-semibold">
+            <div
+              v-if="project.url || project.repository || project.confidential"
+              class="mt-auto flex flex-wrap items-center gap-5 border-t border-line pt-4 text-[15px] font-semibold"
+            >
               <NuxtLink
                 v-if="project.url && project.url !== '#'"
                 :to="project.url"
@@ -133,7 +140,7 @@ const year = (date: string | Date) => new Date(date).getFullYear()
               <span
                 v-if="project.confidential"
                 class="py-1.5 text-sm font-medium text-ink-3"
-              >Private client work, details on request</span>
+              >Private work, happy to talk it through</span>
             </div>
           </div>
         </Reveal>
@@ -141,8 +148,8 @@ const year = (date: string | Date) => new Date(date).getFullYear()
     </section>
 
     <LandingContact
-      title="Have something to build?"
-      description="Open to senior engineering roles, contracts and AI product work."
+      title="Have a role or a project?"
+      description="I am open to full-time and freelance work in AI, automation and software engineering."
     />
   </div>
 </template>

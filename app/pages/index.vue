@@ -32,8 +32,16 @@ useSchemaOrg([
     id="top"
   >
     <HomeHero :page />
-    <HomeWork :page />
-    <HomePlatform :page />
+    <HomeServices :page />
+    <HomeStory
+      id="work"
+      :story="page.work"
+    />
+    <HomeCrm :page />
+    <HomeStory
+      id="platform"
+      :story="page.platform"
+    />
     <HomeExperience :page />
     <HomeMethod :page />
     <HomeNotes :page />

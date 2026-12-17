@@ -45,10 +45,10 @@ const { global } = useAppConfig()
             :alt="page.hero.image.alt"
             width="1052"
             height="1200"
-            style="--ly-pos: 50% 60%"
+            style="--ly-pos: 50% 50%"
             fetchpriority="high"
-            data-source="client"
-            data-subject="project"
+            data-source="stock"
+            data-subject="desk"
           >
           <div class="ly-float hero-card">
             <img

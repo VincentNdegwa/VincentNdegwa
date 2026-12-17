@@ -1,12 +1,12 @@
 # Vincent Ndegwa
 
-> Vincent Ndegwa is a software and AI engineer with six years of experience building scalable software applications and AI products: full-stack platforms, payment systems, RAG pipelines and LLM features. He leads engineering on a multi-tenant ERP and POS platform at Paysoko Systems and holds an MSc in Artificial Intelligence from the Open University of Kenya.
+> Vincent Ndegwa is an AI, automation and software engineer with six years of experience. He builds AI agents, automates manual work and engineers the software behind it. He is open to full-time and freelance work.
 
 ## Pages
 
 - [Home](https://vincentndegwa.com/): Overview, tools, selected work, experience and contact
 - [About](https://vincentndegwa.com/about): Background, education and how Vincent builds software
-- [Projects](https://vincentndegwa.com/projects): Production systems across AI, FinTech and SaaS
+- [Projects](https://vincentndegwa.com/projects): AI assistants, automation and business software
 - [Notes](https://vincentndegwa.com/blog): Technical writing on Laravel, databases, performance and LLM integration
 
 ## Notes

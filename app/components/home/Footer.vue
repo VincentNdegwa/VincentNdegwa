@@ -1,7 +1,6 @@
 <!-- eslint-disable vue/multi-word-component-names -->
 <script setup lang="ts">
 const { global, footer } = useAppConfig()
-const { data: projects } = await useHomeProjects()
 const { data: page } = await useAsyncData('index', () => queryCollection('index').first())
 const year = new Date().getFullYear()
 const social = footer.links.filter(link => link.to.startsWith('http'))
@@ -44,22 +43,15 @@ const social = footer.links.filter(link => link.to.startsWith('http'))
           <div class="span-2 footer__col">
             <h3>Work</h3>
             <ul>
-              <li
-                v-for="project in projects"
-                :key="project.title"
-              >
-                <a
-                  :href="project.url"
-                  target="_blank"
-                  rel="noopener"
-                >{{ project.title }}</a>
-              </li>
+              <li><a href="#work">Legal assistant</a></li>
+              <li><a href="#crm">CRM and billing</a></li>
+              <li><a href="#platform">ERP and POS</a></li>
             </ul>
           </div>
           <div class="span-2 footer__col">
             <h3>Experience</h3>
             <ul>
-              <li><a href="#platform">ERP platform</a></li>
+              <li><a href="#services">What I do</a></li>
               <li><a href="#experience">Roles and tools</a></li>
             </ul>
           </div>

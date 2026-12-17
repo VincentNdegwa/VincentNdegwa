@@ -67,8 +67,8 @@ useSchemaOrg([
     </section>
 
     <LandingContact
-      title="Let's build something that scales."
-      description="Open to senior engineering roles, contracts and AI product work."
+      title="Have a role or a project?"
+      description="I am open to full-time and freelance work in AI, automation and software engineering."
     />
   </div>
 </template>

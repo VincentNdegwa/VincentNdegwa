@@ -1,0 +1,8 @@
+title: CRM with billing and automation
+summary: Quotes, invoices, payments and tax reports added to the open-source CRM Twenty, with workflows that do the follow-up.
+description: An extension of Twenty, the open-source CRM, that adds quotes, invoices, payments, credit notes, several currencies and tax reports. Ten workflows turn accepted quotes into draft invoices, email documents and chase late payments. The AI assistant works on the same records and follows the same rules. Shown with demo data.
+image: /images/home/crm-sales.webp
+featured: true
+order: 2
+tags: ["Workflow automation", "AI assistant", "TypeScript", "PostgreSQL"]
+date: "2026"

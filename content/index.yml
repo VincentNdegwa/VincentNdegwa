@@ -1,35 +1,77 @@
 seo:
-  title: "Vincent Ndegwa | Software and AI Engineer"
-  description: "Vincent Ndegwa is a software and AI engineer who builds scalable software applications and AI products: full-stack platforms, payment systems, RAG pipelines and LLM features."
+  title: "Vincent Ndegwa | AI, Automation and Software Engineer"
+  description: "Vincent Ndegwa builds AI agents, automates manual work and engineers the software behind it. Open to full-time and freelance work."
 title: "Vincent Ndegwa"
-description: "Software and AI engineer building scalable software applications and AI products."
+description: "AI, automation and software engineer."
 
 hero:
-  status: "Available for new roles and projects"
+  status: "Open to full-time and freelance work"
   unavailableStatus: "Not taking on new work right now"
-  headline: "Software and AI engineer for SaaS products"
-  intro: "I'm Vincent Ndegwa. For six years I have built multi-tenant platforms, Stripe payment flows and LLM features. I now lead engineering at Paysoko Systems."
+  headline: "AI, automation and software engineer"
+  intro: "I'm Vincent Ndegwa. I build AI agents, automate slow manual work and write the software that runs it all. In production since 2020."
   image:
-    src: /images/home/smart-aisle.webp
-    alt: The Smart Aisle grocery site open on a laptop in a garden
+    src: /images/home/desk.webp
+    alt: My CRM open on a laptop on a bright desk
   portrait:
     src: /images/home/portrait.webp
     alt: Vincent Ndegwa
 
+services:
+  title: "AI, automation and software I build"
+  items:
+    - title: "AI engineering"
+      description: "Assistants and agents that read, sort and draft. Telliqo reads customer feedback and sends each complaint to the team."
+      image: { src: /images/home/telliqo.webp, alt: "Telliqo home page" }
+      link: { label: "Open Telliqo", to: "https://telliqo-main-9crnhf.laravel.cloud/" }
+    - title: "AI automation"
+      description: "Workflows that take over repeat work. In my CRM, an accepted quote becomes a draft invoice without anyone retyping it."
+      image: { src: /images/home/crm-workflow.webp, alt: "A workflow that starts when a quote is accepted" }
+      link: { label: "See the CRM", to: "#crm" }
+    - title: "Software engineering"
+      description: "Web platforms, APIs, payments and reports that stay quick under load. One report went from 30 seconds to 2."
+      image: { src: /images/home/crm-billing.webp, alt: "A billing dashboard with amounts to collect and due dates" }
+      link: { label: "Read about the report", to: "/blog/laravel-report-generation-30s-to-2s" }
+
 work:
-  title: "Four live products."
-  description: "Open any of them."
+  title: "AI assistant for a legal team"
+  description: "It drafts replies, finds answers in approved sources and keeps track of deadlines. The project is under NDA, so I can talk through the approach but not show the screens."
+  facts:
+    - { label: "Answers", value: "Approved sources only" }
+    - { label: "Deadlines", value: "Tracked across all work" }
+    - { label: "Final decision", value: "Always a person" }
+  link:
+    label: "Ask about this project"
+    to: "https://cal.com/vincent-ndegwa"
+  diagram:
+    layout: "lanes"
+    alt: "A request goes to the AI assistant, which checks approved sources, drafts a reply and tracks the deadline. A person then approves the result."
+    ground: "none"
+    motion: { pulse: "none" }
+    input: { label: "Request", icon: "ui:inbox" }
+    core: { label: "Assistant", icon: "ui:bot" }
+    lanes:
+      - { label: "Sources", icon: "ui:book-check" }
+      - { label: "Draft", icon: "ui:file-pen-line" }
+      - { label: "Deadline", icon: "ui:calendar-clock" }
+    output: { label: "Approval", icon: "ui:user-check" }
+
+crm:
+  title: "CRM with billing and automation built in"
+  description: "I extended Twenty, the open-source CRM, with quotes, invoices, payments and tax reports. Ten workflows send documents, chase late payments and update deals. The AI assistant works on the same records."
+  image:
+    src: /images/home/crm-sales.webp
+    alt: "CRM sales dashboard with open deals, win rate and deals by stage"
 
 platform:
   title: "ERP and point of sale for 100+ terminals"
-  description: "At Paysoko Systems I lead the platform many businesses share for sales, payments and reports. The code is private; these are its numbers."
+  description: "Many businesses share this platform for sales, payments and reports. I led the engineering, sped up the reports and added stock forecasting with AI. The code is private; these are its numbers."
   facts:
     - { label: "Records processed", value: "10k+ a day" }
     - { label: "Report generation", value: "Minutes to seconds" }
     - { label: "Payments", value: "Stripe Connect" }
   link:
-    label: "Read how a 30-second report got to 2"
-    to: "/blog/laravel-report-generation-30s-to-2s"
+    label: "See all projects"
+    to: "/projects"
   diagram:
     layout: "lanes"
     alt: "Sales from more than 100 retail terminals go to one ERP platform, which stores records, splits payments and builds reports."
@@ -45,62 +87,66 @@ platform:
 experience:
   title: "Experience and tools since 2020"
   items:
-    - date: "2024 to now"
+    - date: "2026 to now"
+      position: "AI/Automation Engineer"
+      company: { name: "NCBA Group" }
+      summary: "I build AI agents and automations that take manual work off internal teams, using Azure and Azure AI Foundry. The agents prepare the work; people make the final decision."
+    - date: "2024 to 2026"
       position: "Senior Software Engineer"
       company: { name: "Paysoko Systems" }
-      summary: "Lead engineer on the ERP and POS platform, from payments to AI inventory forecasting."
+      summary: "Led engineering on an ERP and POS platform serving 100+ terminals. Cut report times from minutes to seconds, built split payments and added AI stock forecasting."
     - date: "2021 to 2024"
       position: "Senior Full-Stack and AI Lead"
       company: { name: "Forward Velocity" }
-      summary: "Moved core services to NestJS and built automation that saved the team about 20 hours a week."
+      summary: "Led the move of core services to NestJS and automated routine work, saving the team about 20 hours a week."
     - date: "2020 to 2021"
       position: "Freelance Software Engineer"
       company: { name: "Independent" }
-      summary: "Shipped 10+ production apps for clients worldwide, from React and Next.js frontends to Django and FastAPI backends."
-    - date: "2023 to 2025"
-      position: "MSc Artificial Intelligence"
-      company: { name: "Open University of Kenya" }
-      summary: "The theory behind the AI features I ship."
+      summary: "Delivered 10+ production apps for clients worldwide, with React and Next.js in front and Django and FastAPI behind."
 
 tools:
-  title: "Tools I build with"
-  items:
-    - { name: "OpenAI", icon: "openai" }
-    - { name: "Anthropic", icon: "anthropic", shape: "land" }
-    - { name: "LangChain", icon: "langchain" }
-    - { name: "Hugging Face", icon: "hugging-face" }
-    - { name: "Ollama", icon: "ollama", shape: "tall" }
-    - { name: "Pinecone", icon: "pinecone" }
-    - { name: "Elasticsearch", icon: "elasticsearch" }
-    - { name: "Azure", icon: "azure" }
-    - { name: "Python", icon: "python" }
-    - { name: "FastAPI", icon: "fastapi" }
-    - { name: "Django", icon: "django" }
-    - { name: "Laravel", icon: "laravel" }
-    - { name: "Node.js", icon: "nodejs" }
-    - { name: "NestJS", icon: "nestjs" }
-    - { name: "TypeScript", icon: "typescript" }
-    - { name: "React", icon: "react" }
-    - { name: "Next.js", icon: "nextjs" }
-    - { name: "Vue", icon: "vue" }
-    - { name: "Nuxt", icon: "nuxt", shape: "land" }
-    - { name: "PostgreSQL", icon: "postgres" }
-    - { name: "MySQL", icon: "mysql" }
-    - { name: "Redis", icon: "redis" }
-    - { name: "Docker", icon: "docker", shape: "land" }
-    - { name: "GitHub Actions", icon: "github-actions" }
+  - title: "AI engineering"
+    items:
+      - { name: "Azure AI Foundry", icon: "azure" }
+      - { name: "OpenAI", icon: "openai" }
+      - { name: "Anthropic", icon: "anthropic", shape: "land" }
+      - { name: "LangChain", icon: "langchain" }
+      - { name: "Hugging Face", icon: "hugging-face" }
+      - { name: "Ollama", icon: "ollama", shape: "tall" }
+  - title: "Automation and data"
+    items:
+      - { name: "GitHub Actions", icon: "github-actions" }
+      - { name: "Docker", icon: "docker", shape: "land" }
+      - { name: "Redis", icon: "redis" }
+      - { name: "PostgreSQL", icon: "postgres" }
+      - { name: "MySQL", icon: "mysql" }
+      - { name: "Pinecone", icon: "pinecone" }
+  - title: "Software engineering"
+    items:
+      - { name: "Python", icon: "python" }
+      - { name: "FastAPI", icon: "fastapi" }
+      - { name: "Django", icon: "django" }
+      - { name: "Laravel", icon: "laravel" }
+      - { name: "NestJS", icon: "nestjs" }
+      - { name: "Node.js", icon: "nodejs" }
+      - { name: "TypeScript", icon: "typescript" }
+      - { name: "React", icon: "react" }
+      - { name: "Next.js", icon: "nextjs" }
+      - { name: "Vue", icon: "vue" }
+      - { name: "Nuxt", icon: "nuxt", shape: "land" }
+      - { name: "Elastic", icon: "elasticsearch" }
 
 method:
   title: "My process in three steps"
-  statement: "I design the services, the data and the queues to hold up under load first. AI goes in where it"
-  highlight: "measurably helps the people using the system."
+  statement: "I look for the work people repeat every day. Software should do that part, and"
+  highlight: "people should keep the decisions."
   steps:
-    - title: "Understand the problem"
-      description: "I start with the people it affects and find what is slowing them down."
-    - title: "Design the system"
-      description: "Service boundaries are explicit, modules are testable, and monitoring is there from day one."
-    - title: "Ship and watch it"
-      description: "Code is tested, containerised and deployed through CI, then watched in production until the numbers move."
+    - title: "Find the slow part"
+      description: "I talk to the people doing the work and follow one task from start to finish."
+    - title: "Pick the simplest fix"
+      description: "Sometimes that is an AI agent. Often it is a plain workflow or a faster query."
+    - title: "Ship it and measure"
+      description: "It goes live with tests and logs, and I check that it really saves time."
 
 notes:
   title: "Engineering notes and GitHub activity"
@@ -110,5 +156,5 @@ notes:
     url: "https://github.com/VincentNdegwa"
 
 contact:
-  title: "Book a call about your platform"
-  description: "Open to senior engineering roles, contracts and AI product work."
+  title: "Book a call about a role or a project"
+  description: "I am open to full-time and freelance work in AI, automation and software engineering."

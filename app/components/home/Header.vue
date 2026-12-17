@@ -1,8 +1,13 @@
 <!-- eslint-disable vue/multi-word-component-names -->
 <script setup lang="ts">
 const { global } = useAppConfig()
-const { data: projects } = await useHomeProjects()
-const cards = computed(() => (projects.value || []).slice(0, 3))
+const links = [
+  { label: 'What I do', to: '#services' },
+  { label: 'Work', to: '#work' },
+  { label: 'Experience', to: '#experience' },
+  { label: 'Notes', to: '#notes' },
+  { label: 'About', to: '/about' }
+]
 </script>
 
 <template>
@@ -24,66 +29,15 @@ const cards = computed(() => (projects.value || []).slice(0, 3))
         class="nav__links"
         aria-label="Main"
       >
-        <div class="nav__item">
+        <div
+          v-for="link in links"
+          :key="link.to"
+          class="nav__item"
+        >
           <a
             class="nav__link"
-            href="#work"
-          >Work <svg
-            class="chev"
-            viewBox="0 0 12 12"
-            aria-hidden="true"
-          ><path
-            d="M3 4.5l3 3 3-3"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          /></svg></a>
-          <div class="nav__menu">
-            <div class="wrap grid">
-              <a
-                v-for="project in cards"
-                :key="project.title"
-                class="menu-card span-4"
-                :href="project.url"
-                target="_blank"
-                rel="noopener"
-              >
-                <div class="panel"><img
-                  class="frame__img"
-                  :src="project.cover"
-                  :srcset="homeSrcset(project.cover!, 1400)"
-                  sizes="410px"
-                  width="1400"
-                  height="897"
-                  alt=""
-                  loading="lazy"
-                  style="object-position: 50% 0"
-                ></div>
-                <span class="t-card">{{ project.title }}</span>
-                <span class="t-small muted">{{ project.tags.slice(0, 3).join(', ') }}</span>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="nav__item">
-          <a
-            class="nav__link"
-            href="#experience"
-          >Experience</a>
-        </div>
-        <div class="nav__item">
-          <a
-            class="nav__link"
-            href="#notes"
-          >Notes</a>
-        </div>
-        <div class="nav__item">
-          <a
-            class="nav__link"
-            href="/about"
-          >About</a>
+            :href="link.to"
+          >{{ link.label }}</a>
         </div>
       </nav>
       <div class="nav__actions">

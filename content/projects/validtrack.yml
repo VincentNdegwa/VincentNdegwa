@@ -1,11 +1,10 @@
 title: ValidTrack
 summary: Document compliance that tracks insurance and certification expiry and alerts teams before anything lapses.
-description: A central tracker for insurance renewals and certifications. Laravel Queues and scheduled jobs scan thousands of records daily and send alerts before documents expire, with files on DigitalOcean Spaces and uptime monitoring through Nightwatch.
+description: Tracks insurance renewals and certificates. Scheduled jobs check thousands of records a day and send alerts before a document expires.
 image: /images/validtrack.png
 category: document tracking app
-cover: /images/home/validtrack.webp
 url: "https://validtrack-main-nrqwi2.laravel.cloud/"
 repository: "https://github.com/VincentNdegwa/validtrack"
 order: 6
-tags: ["Laravel", "Queues", "DigitalOcean Spaces", "Automation"]
+tags: ["Scheduled automation", "Laravel", "Queues", "DigitalOcean Spaces"]
 date: "2024"

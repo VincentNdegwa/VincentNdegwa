@@ -1,6 +1,6 @@
 ---
 title: "Why I Chose PostgreSQL Over MongoDB for a CRM Reporting Engine"
-description: Exploring how strategic database choices impact query complexity, reporting accuracy, and long-term maintainability — and why relational won for this use case.
+description: Exploring how strategic database choices impact query complexity, reporting accuracy, and long-term maintainability, and why relational won for this use case.
 date: 2025-03-15
 image: https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1260&auto=format&fit=crop&q=80
 minRead: 5

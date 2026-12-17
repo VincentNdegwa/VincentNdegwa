@@ -25,7 +25,7 @@ export default defineNuxtConfig({
   site: {
     url: 'https://vincentndegwa.com',
     name: 'Vincent Ndegwa',
-    description: 'Software and AI engineer building scalable software applications and AI products: full-stack platforms, payment systems, RAG pipelines and LLM features.',
+    description: 'AI, automation and software engineer. I build AI agents, automate manual work and engineer the software behind it.',
     defaultLocale: 'en'
   },
 
@@ -69,19 +69,20 @@ export default defineNuxtConfig({
     identity: {
       type: 'Person',
       name: 'Vincent Ndegwa',
-      jobTitle: 'Software and AI Engineer',
-      description: 'Software and AI engineer with six years of experience building scalable platforms, payment systems and production AI features.',
+      jobTitle: 'AI, Automation and Software Engineer',
+      description: 'AI, automation and software engineer with six years of experience building production software.',
       image: '/personal/profile.jpeg',
       email: 'ndegwavincent7@gmail.com',
       address: { '@type': 'PostalAddress', 'addressCountry': 'KE' },
-      worksFor: { '@type': 'Organization', 'name': 'Paysoko Systems' },
       alumniOf: [
-        { '@type': 'CollegeOrUniversity', 'name': 'Open University of Kenya' },
         { '@type': 'CollegeOrUniversity', 'name': 'Kirinyaga University' }
       ],
       knowsAbout: [
         'Software Engineering',
         'Artificial Intelligence',
+        'AI Agents',
+        'Workflow Automation',
+        'Azure AI Foundry',
         'Large Language Models',
         'Retrieval-Augmented Generation',
         'Laravel',

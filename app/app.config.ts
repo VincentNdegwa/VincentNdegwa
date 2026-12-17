@@ -1,7 +1,7 @@
 export default defineAppConfig({
   global: {
     name: 'Vincent Ndegwa',
-    role: 'Software and AI Engineer',
+    role: 'AI, Automation and Software Engineer',
     picture: {
       dark: '/personal/profile.jpeg',
       light: '/personal/profile.jpeg',

@@ -1,6 +1,10 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
 export const navLinks: NavigationMenuItem[] = [{
+  label: 'What I do',
+  icon: 'i-lucide-layers',
+  to: '/#services'
+}, {
   label: 'Work',
   icon: 'i-lucide-briefcase',
   to: '/#work'

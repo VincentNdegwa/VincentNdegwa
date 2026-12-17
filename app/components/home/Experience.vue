@@ -31,26 +31,31 @@ defineProps<{
           </li>
         </ul>
         <div class="tool-panel span-6 start-7">
-          <ul
-            class="tool-grid"
-            :aria-label="page.tools.title"
+          <div
+            v-for="group in page.tools"
+            :key="group.title"
           >
-            <li
-              v-for="tool in page.tools.items"
-              :key="tool.name"
-            >
-              <span class="ic-tile ic-tile--48"><img
-                class="ic"
-                :class="tool.shape && `ic-${tool.shape}`"
-                :src="`/assets/icons/${tool.icon}.svg`"
-                alt=""
-                width="28"
-                height="28"
-                loading="lazy"
-              ></span>
-              <span class="t-label">{{ tool.name }}</span>
-            </li>
-          </ul>
+            <h3 class="t-card">
+              {{ group.title }}
+            </h3>
+            <ul class="tool-grid">
+              <li
+                v-for="tool in group.items"
+                :key="tool.name"
+              >
+                <span class="ic-tile ic-tile--48"><img
+                  class="ic"
+                  :class="tool.shape && `ic-${tool.shape}`"
+                  :src="`/assets/icons/${tool.icon}.svg`"
+                  alt=""
+                  width="28"
+                  height="28"
+                  loading="lazy"
+                ></span>
+                <span class="t-label">{{ tool.name }}</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>

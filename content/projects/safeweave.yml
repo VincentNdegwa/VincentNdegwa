@@ -1,10 +1,10 @@
 title: SafeWeave
 summary: A construction safety platform that digitises site inductions, RAMS and document approvals.
-description: Compliance platform for high-risk construction sites. Digitises inductions, RAMS and document approvals with role-based access, full audit trails and AI-assisted document verification that automates reporting.
+description: Replaces paper inductions, RAMS and document approvals on construction sites. Includes AI-assisted document checks, role-based access and a full audit trail.
 category: construction safety platform
-cover: /images/home/safeweave.webp
+image: /images/home/safeweave.webp
 url: "https://safeweave-main-jpsyxp.laravel.cloud/"
 repository: "https://github.com/VincentNdegwa/safeweave"
 order: 5
-tags: ["Laravel", "RBAC", "Audit trail", "Compliance"]
+tags: ["AI document checks", "Laravel", "Role-based access", "Audit trail"]
 date: "2024"
