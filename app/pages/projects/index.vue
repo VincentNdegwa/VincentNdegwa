@@ -68,7 +68,7 @@ const year = (date: string | Date) => new Date(date).getFullYear()
           <NuxtImg
             v-if="project.image"
             :src="project.image"
-            :alt="`${project.title} screenshot`"
+            :alt="project.imageAlt || `${project.title} screenshot`"
             width="1000"
             format="webp"
             loading="lazy"
@@ -93,7 +93,7 @@ const year = (date: string | Date) => new Date(date).getFullYear()
               <h2 class="text-2xl font-semibold tracking-[-0.015em] text-ink">
                 {{ project.title }}
               </h2>
-              <span class="font-mono text-[13px] text-ink-3">{{ year(project.date) }}</span>
+              <span class="shrink-0 font-mono text-[13px] text-ink-3">{{ project.stage || year(project.date) }}</span>
             </div>
             <p class="text-[15px] leading-relaxed text-ink-2">
               {{ project.description }}
@@ -108,9 +108,21 @@ const year = (date: string | Date) => new Date(date).getFullYear()
               </li>
             </ul>
             <div
-              v-if="project.url || project.repository || project.confidential"
+              v-if="project.steps?.length || project.url || project.repository || project.confidential"
               class="mt-auto flex flex-wrap items-center gap-5 border-t border-line pt-4 text-[15px] font-semibold"
             >
+              <NuxtLink
+                v-if="project.steps?.length"
+                :to="projectPath(project)"
+                :aria-label="`How it works: ${project.title}`"
+                class="inline-flex items-center gap-1.5 py-1.5 text-accent hover:underline underline-offset-4"
+              >
+                How it works
+                <UIcon
+                  name="i-lucide-arrow-right"
+                  class="size-4"
+                />
+              </NuxtLink>
               <NuxtLink
                 v-if="project.url && project.url !== '#'"
                 :to="project.url"

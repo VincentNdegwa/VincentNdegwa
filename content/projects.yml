@@ -1,8 +1,8 @@
 title: Projects
-description: AI assistants, automation and business software, from private client systems to products you can open and try.
+description: AI agents, automation and business software. Each project explains how it works and what it is built with.
 seo:
   title: AI, Automation and Software Projects
-  description: AI, automation and software projects by Vincent Ndegwa, with live links and source code where available.
+  description: AI, automation and software projects by Vincent Ndegwa, with how each one works, the tools behind it and the hard parts.
 links:
   - label: "Book a call"
     to: "https://cal.com/vincent-ndegwa"

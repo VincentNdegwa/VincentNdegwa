@@ -20,9 +20,9 @@ services:
   title: "AI, automation and software I build"
   items:
     - title: "AI engineering"
-      description: "Assistants and agents that read, sort and draft. Telliqo reads customer feedback and sends each complaint to the team."
-      image: { src: /images/home/telliqo.webp, alt: "Telliqo home page" }
-      link: { label: "Open Telliqo", to: "https://telliqo-main-9crnhf.laravel.cloud/" }
+      description: "Agents that read documents, check them against your records and draft the next step for a person to approve."
+      image: { src: /images/home/invoices-list.webp, alt: "A list of supplier invoices with the result of each check" }
+      link: { label: "See the agent projects", to: "#projects" }
     - title: "AI automation"
       description: "Workflows that take over repeat work. In my CRM, an accepted quote becomes a draft invoice without anyone retyping it."
       image: { src: /images/home/crm-workflow.webp, alt: "A workflow that starts when a quote is accepted" }
@@ -83,6 +83,10 @@ platform:
       - { label: "Sales records", icon: "mysql", sub: "MySQL" }
       - { label: "Split payments", icon: "stripe", sub: "Stripe Connect" }
       - { label: "Report queue", icon: "redis", sub: "Redis" }
+
+projects:
+  title: "Three AI agent systems I designed"
+  description: "Each one takes on a job that people still do by hand, and leaves the final decision with a person."
 
 experience:
   title: "Experience and tools since 2020"

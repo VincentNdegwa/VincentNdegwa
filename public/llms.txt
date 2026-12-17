@@ -6,7 +6,10 @@
 
 - [Home](https://vincentndegwa.com/): Overview, tools, selected work, experience and contact
 - [About](https://vincentndegwa.com/about): Background, education and how Vincent builds software
-- [Projects](https://vincentndegwa.com/projects): AI assistants, automation and business software
+- [Projects](https://vincentndegwa.com/projects): AI agents, automation and business software
+- [Invoice automation platform](https://vincentndegwa.com/projects/invoice-automation): Concept. Reads supplier invoices and checks them against orders and deliveries
+- [Incident investigation agent](https://vincentndegwa.com/projects/incident-agent): Concept. Finds the likely cause of an outage from logs, metrics, traces and releases
+- [AI agent control platform](https://vincentndegwa.com/projects/agent-control): Concept. Rules, limits, approvals and a log for AI agents that use company tools
 - [Notes](https://vincentndegwa.com/blog): Technical writing on Laravel, databases, performance and LLM integration
 
 ## Notes

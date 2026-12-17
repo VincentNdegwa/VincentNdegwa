@@ -1,0 +1,30 @@
+title: Invoice automation platform
+summary: Reads supplier invoices, checks them against the order and the delivery, and explains anything that does not match. A person approves every payment.
+description: Software for a finance team that gets hundreds of supplier invoices. It reads each PDF, checks the sums and compares the invoice with the order and the delivery. When something does not match, an agent finds out why and drafts the email to the supplier.
+stage: Concept
+image: /images/home/invoices.webp
+imageAlt: An invoice for 100 packs beside a check that shows 80 were delivered, with a suggested part payment
+gallery:
+  - src: /images/home/invoices-list.webp
+    alt: A list of supplier invoices with amounts, due dates and the result of each check
+featured: true
+order: 3
+steps:
+  - title: Read the invoice
+    description: An invoice comes in by email or upload. A vision model turns the PDF into supplier, lines, tax and total. The original file is always kept.
+  - title: Check the facts
+    description: Plain code checks the sums, looks for duplicates and flags new bank details. It then compares every line with the order and the delivery record.
+  - title: Explain the difference
+    description: If the numbers disagree, an agent looks through orders, deliveries and emails. It says what happened, shows its sources and suggests what to pay.
+  - title: Approve and pay
+    description: A person approves, changes or rejects the suggestion. Only then is the payment recorded, with the full history beside it.
+stack:
+  - { label: "Backend", value: "Python, FastAPI" }
+  - { label: "Long-running steps", value: "Temporal" }
+  - { label: "Agent", value: "LangGraph, Azure AI Foundry" }
+  - { label: "Data and files", value: "PostgreSQL, S3 storage" }
+  - { label: "Screens", value: "Nuxt, TypeScript" }
+challenge: An invoice must never be paid twice, even if a server restarts halfway through. Each step is saved before the next one starts, and each payment has a key that can only be used once. When the model is unsure about a field, the invoice goes to a person.
+test: A set of 200 made-up invoices with known answers, including blurred scans, duplicates and changed bank details. It measures how many fields are read correctly and how many invoices need no manual work.
+tags: ["AI agents", "Document reading", "FastAPI", "Temporal", "PostgreSQL"]
+date: "2026"

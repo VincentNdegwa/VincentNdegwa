@@ -1,0 +1,27 @@
+title: AI agent control platform
+summary: A checkpoint between AI agents and company tools. It applies the rules, limits spending and asks a person before risky actions.
+description: Companies want AI agents to use real tools without handing them every key. This platform sits in between. Each request is allowed, blocked or held for approval, and every decision goes into a log that shows if it was edited.
+stage: Concept
+image: /images/home/gateway.webp
+imageAlt: A live list of agent requests beside a 184 dollar refund that is waiting for approval
+featured: true
+order: 5
+steps:
+  - title: Give each agent an identity
+    description: Every agent has its own key, its own list of tools and its own budget. No agent shares a person's login.
+  - title: Check every request
+    description: Agents call tools through the gateway, never directly. Written rules decide what is allowed, such as refunds up to 100 dollars.
+  - title: Ask a person when it matters
+    description: Risky actions wait for approval. The reviewer sees the request, the rule that stopped it and what the agent did before.
+  - title: Keep a record
+    description: Each log entry is linked to the one before it, so a changed entry is easy to spot. One button stops every agent.
+stack:
+  - { label: "Gateway", value: "TypeScript, NestJS, MCP" }
+  - { label: "Rules", value: "Open Policy Agent" }
+  - { label: "Data and limits", value: "PostgreSQL, Redis" }
+  - { label: "Live dashboard", value: "Vue, WebSockets" }
+  - { label: "For developers", value: "Python and TypeScript SDKs" }
+challenge: The gateway sits in front of everything, so it has to be quick and it has to fail safely. If the rules cannot be checked, the action is refused. Text inside an email or a document is treated as data and can never change what an agent is allowed to do.
+test: Attack tests, such as hidden instructions inside a document or an agent asking for a tool it does not have. It also measures how much time the gateway adds to each request.
+tags: ["AI security", "MCP", "NestJS", "Open Policy Agent", "Redis"]
+date: "2026"

@@ -112,3 +112,24 @@ html[data-type="service"].dark {
   .nav .nav__logo .mark { display: none; }
   .tool-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Projects: the first one wide with its words beside it, the next two side by side below. */
+.project-grid { display: grid; gap: var(--s-7) var(--s-5); }
+.project { display: grid; align-content: start; gap: var(--s-4); min-width: 0; }
+.project__shot { overflow: clip; border: 1px solid var(--line); border-radius: var(--r-lg); }
+.project__shot img { display: block; width: 100%; height: auto; aspect-ratio: 2000 / 1281; }
+.project__text { display: grid; align-content: start; gap: var(--s-3); }
+.project__text > p { max-width: 60ch; }
+.project__foot { display: flex; align-items: center; gap: var(--s-4); }
+@media (min-width: 640px) {
+  .project-grid { grid-template-columns: 1fr 1fr; }
+  .project:first-child { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .project:first-child { grid-template-columns: 2fr 1fr; align-items: center; gap: var(--s-6); }
+}
+@media (max-width: 639px) {
+  #projects { --hm: 2; }
+  /* A phone shows the upper left part of each screen at a size that can be read. */
+  .project__shot img { aspect-ratio: 4 / 3; object-fit: cover; object-position: 0 0; }
+}

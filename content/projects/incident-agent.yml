@@ -1,0 +1,27 @@
+title: Incident investigation agent
+summary: When a service breaks, it checks logs, metrics, traces and recent releases, then reports the likely cause with the evidence.
+description: An on-call assistant for engineering teams. An alert starts it, and it works through the possible causes the way an engineer would. It rules each one in or out with evidence and suggests a fix for a person to apply.
+stage: Concept
+image: /images/home/incident.webp
+imageAlt: An incident page with error and connection charts, matching logs and the code change that caused the failure
+featured: true
+order: 4
+steps:
+  - title: Start from the alert
+    description: Monitoring notices that something is wrong and starts an investigation. The agent collects what changed in the hour before.
+  - title: List possible causes
+    description: A lead agent writes down what could explain the failure, such as a release, a slow database, more traffic or an outside service.
+  - title: Check each one
+    description: Helper agents query logs, metrics, traces and Git. All access is read only, so an investigation cannot make the problem worse.
+  - title: Report with evidence
+    description: The team gets a timeline, the likely cause, links to the proof and a suggested fix. If the evidence is weak, the report says so.
+stack:
+  - { label: "Agents", value: "Python, LangGraph" }
+  - { label: "Access to data", value: "Read-only MCP servers" }
+  - { label: "Monitoring", value: "OpenTelemetry, Prometheus" }
+  - { label: "Logs and traces", value: "Loki, Tempo, Grafana" }
+  - { label: "Test system", value: "Docker Compose, 5 services" }
+challenge: Logs are far too large to hand to a model. The agent has to ask narrow questions, work with summaries and stay inside a time and cost limit. It also has to admit when it does not know, because a confident wrong answer wastes an engineer's night.
+test: A small online shop made of five services, broken on purpose in 30 different ways. It measures how often the real cause is found, how long that takes and what each investigation costs.
+tags: ["Multi-agent", "MCP", "OpenTelemetry", "LangGraph", "Grafana"]
+date: "2026"

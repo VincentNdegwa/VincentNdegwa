@@ -3,7 +3,7 @@ summary: Many businesses run sales, payments and reports on one platform, and th
 description: Led development of a shared ERP and POS platform that takes writes from 100+ retail terminals at once. Brought MySQL reports down from minutes to seconds, built split payments and subscriptions on Stripe Connect, added AI stock forecasting and automated releases with Docker and GitHub Actions.
 confidential: true
 featured: true
-order: 3
+order: 6
 metrics:
   - value: Seconds
     label: report generation, down from minutes

@@ -74,6 +74,7 @@ export default defineContentConfig({
           image: createImageSchema()
         }),
         platform: createStorySchema(),
+        projects: createBaseSchema(),
         experience: z.object({
           title: z.string(),
           items: z.array(z.object({
@@ -119,6 +120,15 @@ export default defineContentConfig({
         summary: z.string().nonempty(),
         description: z.string().nonempty(),
         image: z.string().editor({ input: 'media' }).optional(),
+        imageAlt: z.string().optional(),
+        gallery: z.array(createImageSchema()).optional(),
+        // A small tag such as "Concept". Remove it once the project is live
+        stage: z.string().optional(),
+        // Projects with steps get a page of their own at /projects/<file name>
+        steps: z.array(createBaseSchema()).optional(),
+        stack: z.array(createMetricSchema()).optional(),
+        challenge: z.string().optional(),
+        test: z.string().optional(),
         // Shown on the projects page when there is no image or metric
         category: z.string().optional(),
         url: z.string().optional(),
