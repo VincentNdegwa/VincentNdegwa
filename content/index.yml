@@ -7,139 +7,108 @@ description: "Software and AI engineer building scalable software applications a
 hero:
   status: "Available for new roles and projects"
   unavailableStatus: "Not taking on new work right now"
-  headline: "I build scalable software and"
-  highlight: "AI products."
-  intro: "I'm Vincent, a software and AI engineer with six years shipping platforms, payments and LLM features for teams worldwide."
-  links:
-    - label: "View work"
-      to: "#work"
-      variant: "solid"
-    - label: "Book a call"
-      to: "https://cal.com/vincent-ndegwa"
-      variant: "outline"
-      target: "_blank"
+  headline: "Software and AI engineer for SaaS products"
+  intro: "I'm Vincent Ndegwa. For six years I have built multi-tenant platforms, Stripe payment flows and LLM features. I now lead engineering at Paysoko Systems."
   image:
-    src: /personal/profile.jpeg
-    alt: Portrait of Vincent Ndegwa
+    src: /images/home/smart-aisle.webp
+    alt: The Smart Aisle grocery site open on a laptop in a garden
+  portrait:
+    src: /images/home/portrait.webp
+    alt: Vincent Ndegwa
+
+work:
+  title: "Four live products."
+  description: "Open any of them."
+
+platform:
+  title: "ERP and point of sale for 100+ terminals"
+  description: "At Paysoko Systems I lead the platform many businesses share for sales, payments and reports. The code is private; these are its numbers."
+  facts:
+    - { label: "Records processed", value: "10k+ a day" }
+    - { label: "Report generation", value: "Minutes to seconds" }
+    - { label: "Payments", value: "Stripe Connect" }
+  link:
+    label: "Read how a 30-second report got to 2"
+    to: "/blog/laravel-report-generation-30s-to-2s"
+  diagram:
+    layout: "lanes"
+    alt: "Sales from more than 100 retail terminals go to one ERP platform, which stores records, splits payments and builds reports."
+    ground: "none"
+    motion: { pulse: "none" }
+    input: { label: "Terminals", icon: "ui:monitor", meta: "100+" }
+    core: { label: "ERP and POS", icon: "laravel" }
+    lanes:
+      - { label: "Sales records", icon: "mysql", sub: "MySQL" }
+      - { label: "Split payments", icon: "stripe", sub: "Stripe Connect" }
+      - { label: "Report queue", icon: "redis", sub: "Redis" }
+
+experience:
+  title: "Experience and tools since 2020"
+  items:
+    - date: "2024 to now"
+      position: "Senior Software Engineer"
+      company: { name: "Paysoko Systems" }
+      summary: "Lead engineer on the ERP and POS platform, from payments to AI inventory forecasting."
+    - date: "2021 to 2024"
+      position: "Senior Full-Stack and AI Lead"
+      company: { name: "Forward Velocity" }
+      summary: "Moved core services to NestJS and built automation that saved the team about 20 hours a week."
+    - date: "2020 to 2021"
+      position: "Freelance Software Engineer"
+      company: { name: "Independent" }
+      summary: "Shipped 10+ production apps for clients worldwide, from React and Next.js frontends to Django and FastAPI backends."
+    - date: "2023 to 2025"
+      position: "MSc Artificial Intelligence"
+      company: { name: "Open University of Kenya" }
+      summary: "The theory behind the AI features I ship."
 
 tools:
   title: "Tools I build with"
-  rows:
-    - - { name: "OpenAI", icon: "i-simple-icons-openai" }
-      - { name: "Anthropic", icon: "i-simple-icons-anthropic" }
-      - { name: "LangChain", icon: "i-simple-icons-langchain" }
-      - { name: "LangGraph" }
-      - { name: "LlamaIndex" }
-      - { name: "Hugging Face", icon: "i-simple-icons-huggingface" }
-      - { name: "Ollama", icon: "i-simple-icons-ollama" }
-      - { name: "pgvector" }
-      - { name: "Pinecone" }
-      - { name: "Elasticsearch", icon: "i-simple-icons-elasticsearch" }
-      - { name: "Microsoft Foundry" }
-      - { name: "Azure" }
-      - { name: "Python", icon: "i-simple-icons-python" }
-      - { name: "FastAPI", icon: "i-simple-icons-fastapi" }
-    - - { name: "Laravel", icon: "i-simple-icons-laravel" }
-      - { name: "Django", icon: "i-simple-icons-django" }
-      - { name: "Node.js", icon: "i-simple-icons-nodedotjs" }
-      - { name: "NestJS", icon: "i-simple-icons-nestjs" }
-      - { name: "Vue 3", icon: "i-simple-icons-vuedotjs" }
-      - { name: "Nuxt", icon: "i-simple-icons-nuxt" }
-      - { name: "React", icon: "i-simple-icons-react" }
-      - { name: "Next.js", icon: "i-simple-icons-nextdotjs" }
-      - { name: "TypeScript", icon: "i-simple-icons-typescript" }
-      - { name: "PostgreSQL", icon: "i-simple-icons-postgresql" }
-      - { name: "MySQL", icon: "i-simple-icons-mysql" }
-      - { name: "Redis", icon: "i-simple-icons-redis" }
-      - { name: "Docker", icon: "i-simple-icons-docker" }
-      - { name: "GitHub Actions", icon: "i-simple-icons-githubactions" }
-      - { name: "Google Cloud", icon: "i-simple-icons-googlecloud" }
-
-about:
-  title: "Reliable systems first. Then AI"
-  highlight: "where it earns its place."
-  stats:
-    - value: "6+"
-      label: "years building in production"
-    - value: "10+"
-      label: "products shipped for clients"
-    - value: "10k+"
-      label: "concurrent users served"
-    - value: "MSc"
-      label: "in Artificial Intelligence"
-  process:
-    title: "How I work"
-    steps:
-      - title: "Understand"
-        description: "Start with the problem and the people it affects, then find what is really slowing them down."
-      - title: "Architect"
-        description: "Design services, data and queues that hold up under load, with AI added only where it measurably helps."
-      - title: "Ship"
-        description: "Tested, containerised and deployed through CI, then watched in production until the numbers move."
-
-work:
-  title: "Work I'm"
-  highlight: "proud of"
-  description: "Four products, each measured by what it changed for the people using it."
-  link:
-    label: "All projects"
-    to: "/projects"
-
-experience:
-  title: "Experience"
   items:
-    - date: "2024 - Now"
-      current: true
-      position: "Senior Software Engineer"
-      company:
-        name: "Paysoko Systems"
-        url: "https://paysoko.com"
-      summary: "Lead engineer on a multi-tenant ERP and POS platform: Stripe Connect payments and subscriptions, real-time data, AI-driven inventory forecasting and automated delivery pipelines."
-    - date: "2021 - 2024"
-      position: "Senior Full-Stack and AI Lead"
-      company:
-        name: "Forward Velocity"
-      summary: "Led full-stack and AI work across several products. Moved core services to NestJS behind an API gateway and built automation that saved the team about 20 hours a week."
-    - date: "2020 - 2021"
-      position: "Freelance Software Engineer"
-      company:
-        name: "Independent"
-      summary: "Designed and shipped 10+ production apps for clients worldwide, from React and Next.js frontends to Django and FastAPI backends."
-    - date: "2023 - 2025"
-      position: "MSc Artificial Intelligence"
-      company:
-        name: "Open University of Kenya"
-      summary: "Applied machine learning and intelligent automation: the theory behind the AI features I ship."
+    - { name: "OpenAI", icon: "openai" }
+    - { name: "Anthropic", icon: "anthropic", shape: "land" }
+    - { name: "LangChain", icon: "langchain" }
+    - { name: "Hugging Face", icon: "hugging-face" }
+    - { name: "Ollama", icon: "ollama", shape: "tall" }
+    - { name: "Pinecone", icon: "pinecone" }
+    - { name: "Elasticsearch", icon: "elasticsearch" }
+    - { name: "Azure", icon: "azure" }
+    - { name: "Python", icon: "python" }
+    - { name: "FastAPI", icon: "fastapi" }
+    - { name: "Django", icon: "django" }
+    - { name: "Laravel", icon: "laravel" }
+    - { name: "Node.js", icon: "nodejs" }
+    - { name: "NestJS", icon: "nestjs" }
+    - { name: "TypeScript", icon: "typescript" }
+    - { name: "React", icon: "react" }
+    - { name: "Next.js", icon: "nextjs" }
+    - { name: "Vue", icon: "vue" }
+    - { name: "Nuxt", icon: "nuxt", shape: "land" }
+    - { name: "PostgreSQL", icon: "postgres" }
+    - { name: "MySQL", icon: "mysql" }
+    - { name: "Redis", icon: "redis" }
+    - { name: "Docker", icon: "docker", shape: "land" }
+    - { name: "GitHub Actions", icon: "github-actions" }
 
-lab:
-  title: "Built"
-  highlight: "after hours"
-  description: "Side projects and experiments from my GitHub."
-  now:
-    title: "Now working on"
-    items:
-      - "Agentic workflows with LangChain and LangGraph."
-      - "Vector search in pgvector, Pinecone, Chroma and FAISS."
-      - "Retrieval strategies for production RAG."
-      - "Bridging classic software engineering with modern AI systems."
-  repos:
-    - name: "SafeWeave"
-      description: "Construction safety platform for site inductions and RAMS approvals, with full audit trails and AI-assisted document checks."
-      stack: "Laravel, RBAC"
-      url: "https://github.com/VincentNdegwa/safeweave"
-    - name: "ValidTrack"
-      description: "Tracks insurance and certification expiry, scanning thousands of records daily and alerting before documents lapse."
-      stack: "Laravel, Queues"
-      url: "https://github.com/VincentNdegwa/validtrack"
-    - name: "fin-data-pipeline"
-      description: "Scripts and notebooks that clean and analyse financial transaction data."
-      stack: "Python, Jupyter"
-      url: "https://github.com/VincentNdegwa/fin-data-pipeline"
+method:
+  title: "My process in three steps"
+  statement: "I design the services, the data and the queues to hold up under load first. AI goes in where it"
+  highlight: "measurably helps the people using the system."
+  steps:
+    - title: "Understand the problem"
+      description: "I start with the people it affects and find what is slowing them down."
+    - title: "Design the system"
+      description: "Service boundaries are explicit, modules are testable, and monitoring is there from day one."
+    - title: "Ship and watch it"
+      description: "Code is tested, containerised and deployed through CI, then watched in production until the numbers move."
+
+notes:
+  title: "Engineering notes and GitHub activity"
   github:
-    label: "@VincentNdegwa on GitHub"
+    label: "GitHub contributions by VincentNdegwa over the past year"
     username: "VincentNdegwa"
     url: "https://github.com/VincentNdegwa"
 
 contact:
-  title: "Let's build something that scales."
+  title: "Book a call about your platform"
   description: "Open to senior engineering roles, contracts and AI product work."

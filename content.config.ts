@@ -35,13 +35,6 @@ const createMetricSchema = () => z.object({
   label: z.string()
 })
 
-// A section headline with an optional emphasised tail, rendered in italic accent.
-const createHeadingSchema = () => z.object({
-  title: z.string(),
-  highlight: z.string().optional(),
-  description: z.string().optional()
-})
-
 export default defineContentConfig({
   collections: {
     index: defineCollection({
@@ -50,57 +43,50 @@ export default defineContentConfig({
       schema: z.object({
         hero: z.object({
           status: z.string(),
-          unavailableStatus: z.string().optional(),
+          unavailableStatus: z.string(),
           headline: z.string(),
-          highlight: z.string().optional(),
           intro: z.string(),
-          links: z.array(createButtonSchema()),
-          image: createImageSchema()
+          image: createImageSchema(),
+          portrait: createImageSchema()
         }),
-        tools: z.object({
+        work: createBaseSchema(),
+        platform: createBaseSchema().extend({
+          facts: z.array(createMetricSchema()),
+          link: z.object({
+            label: z.string(),
+            to: z.string()
+          }),
+          // A diagram spec for public/assets/diagrams/diagram.js
+          diagram: z.record(z.string(), z.any())
+        }),
+        experience: z.object({
           title: z.string(),
-          rows: z.array(z.array(z.object({
-            name: z.string(),
-            icon: z.string().editor({ input: 'icon' }).optional()
-          })))
-        }),
-        about: createHeadingSchema().extend({
-          stats: z.array(createMetricSchema()),
-          process: z.object({
-            title: z.string(),
-            steps: z.array(z.object({
-              title: z.string(),
-              description: z.string()
-            }))
-          })
-        }),
-        work: createHeadingSchema().extend({
-          link: createButtonSchema().optional()
-        }),
-        experience: createHeadingSchema().extend({
           items: z.array(z.object({
             date: z.string(),
-            current: z.boolean().optional(),
             position: z.string(),
             summary: z.string(),
             company: z.object({
-              name: z.string(),
-              url: z.string().optional()
+              name: z.string()
             })
-          })),
-          cv: createButtonSchema().optional()
+          }))
         }),
-        lab: createHeadingSchema().extend({
-          now: z.object({
-            title: z.string(),
-            items: z.array(z.string())
-          }),
-          repos: z.array(z.object({
+        tools: z.object({
+          title: z.string(),
+          items: z.array(z.object({
             name: z.string(),
-            description: z.string(),
-            stack: z.string(),
-            url: z.string()
-          })),
+            // File name in public/assets/icons
+            icon: z.string(),
+            shape: z.enum(['land', 'tall']).optional()
+          }))
+        }),
+        method: z.object({
+          title: z.string(),
+          statement: z.string(),
+          highlight: z.string(),
+          steps: z.array(createBaseSchema())
+        }),
+        notes: z.object({
+          title: z.string(),
           github: z.object({
             label: z.string(),
             username: z.string(),
@@ -118,6 +104,10 @@ export default defineContentConfig({
         summary: z.string().nonempty(),
         description: z.string().nonempty(),
         image: z.string().editor({ input: 'media' }).optional(),
+        // What the product is, beside its name on the home page
+        category: z.string().optional(),
+        // Screenshot for the home page; a project needs this and a url to appear there
+        cover: z.string().editor({ input: 'media' }).optional(),
         url: z.string().optional(),
         repository: z.string().optional(),
         confidential: z.boolean().optional(),

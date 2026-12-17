@@ -1,4 +1,8 @@
 <script setup lang="ts">
+definePageMeta({
+  layout: 'home'
+})
+
 const { data: page } = await useAsyncData('index', () => {
   return queryCollection('index').first()
 })
@@ -23,16 +27,15 @@ useSchemaOrg([
 </script>
 
 <template>
-  <div v-if="page">
-    <LandingHero :page />
-    <LandingTools :page />
-    <LandingAbout :page />
-    <LandingWork :page />
-    <LandingWorkExperience :page />
-    <LandingLab :page />
-    <LandingContact
-      :title="page.contact.title"
-      :description="page.contact.description"
-    />
-  </div>
+  <main
+    v-if="page"
+    id="top"
+  >
+    <HomeHero :page />
+    <HomeWork :page />
+    <HomePlatform :page />
+    <HomeExperience :page />
+    <HomeMethod :page />
+    <HomeNotes :page />
+  </main>
 </template>

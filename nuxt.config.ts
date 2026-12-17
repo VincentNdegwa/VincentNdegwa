@@ -31,6 +31,8 @@ export default defineNuxtConfig({
 
   // Blog slugs were renamed to match their articles; keep the old URLs working.
   routeRules: {
+    // The home page is static HTML plus the kit in public/assets (see app/layouts/home.vue).
+    '/': { noScripts: true },
     '/blog/from-mockup-to-market': { redirect: { to: '/blog/laravel-report-generation-30s-to-2s', statusCode: 301 } },
     '/blog/how-i-built-my-own-design-system-from-scratch': { redirect: { to: '/blog/integrating-llms-into-laravel-python-microservices', statusCode: 301 } },
     '/blog/psychology-of-color-in-ui-design': { redirect: { to: '/blog/postgresql-vs-mongodb-crm-reporting', statusCode: 301 } },

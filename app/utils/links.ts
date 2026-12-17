@@ -9,9 +9,9 @@ export const navLinks: NavigationMenuItem[] = [{
   icon: 'i-lucide-route',
   to: '/#experience'
 }, {
-  label: 'Lab',
-  icon: 'i-lucide-flask-conical',
-  to: '/#lab'
+  label: 'Notes',
+  icon: 'i-lucide-notebook-pen',
+  to: '/blog'
 }, {
   label: 'About',
   icon: 'i-lucide-user',

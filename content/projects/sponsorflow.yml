@@ -2,6 +2,8 @@ title: SponsorFlow
 summary: Escrow-backed payments between brands and creators, with every state change live from deposit to release.
 description: A creator economy platform for real-time brand and creator collaboration. Built Stripe Connect split payments, recurring billing and multi-gateway integrations (Stripe, Paystack, Flutterwave) on Laravel Reverb WebSockets and Livewire.
 image: /images/sponsorflow.png
+category: creator payments platform
+cover: /images/home/sponsorflow.webp
 url: "https://sponsorflow-main-vbgrny.laravel.cloud/"
 repository: "https://github.com/VincentNdegwa/sponsoflow"
 featured: true

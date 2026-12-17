@@ -3,6 +3,11 @@
 @import "@nuxt/ui";
 
 @source "../../../content/**/*";
+/* The home page uses the kit in public/assets; its class names (grid, start-7, ...) are not utilities. */
+@source not "../../components/home";
+@source not "../../layouts/home.vue";
+@source not "../../../public/assets";
+@source not "../../../.agents";
 
 @theme static {
   --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;

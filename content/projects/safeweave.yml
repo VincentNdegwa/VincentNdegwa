@@ -1,6 +1,8 @@
 title: SafeWeave
 summary: A construction safety platform that digitises site inductions, RAMS and document approvals.
 description: Compliance platform for high-risk construction sites. Digitises inductions, RAMS and document approvals with role-based access, full audit trails and AI-assisted document verification that automates reporting.
+category: construction safety platform
+cover: /images/home/safeweave.webp
 url: "https://safeweave-main-jpsyxp.laravel.cloud/"
 repository: "https://github.com/VincentNdegwa/safeweave"
 order: 5

@@ -9,6 +9,9 @@ dist
 # Node dependencies
 node_modules
 
+# Design skill working files
+.taste-skill
+
 # Logs
 logs
 *.log

@@ -1,0 +1,95 @@
+/* Brand tokens for the kit, printed by its start.mjs from the site's own palette (main.css). */
+html[data-type="service"] {
+  --p-bg: #f2f4f0; --p-surface: #e4ebe7; --p-ink: #13201c; --p-muted: #56635f;
+  --p-accent: #0e4a43; --p-accent-ink: #f2f4f0; --p-action: #0e4a43; --p-action-ink: #f2f4f0;
+  --p-inv-bg: #13201c; --p-inv-surface: #202c28; --p-inv-ink: #f2f4f0; --p-inv-muted: #959c98;
+  --p-inv-accent: #f2f4f0; --p-inv-accent-ink: #13201c; --p-inv-action: #f2f4f0; --p-inv-action-ink: #13201c;
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.028em;
+  --display-tracking-xl: -0.036em;
+  --display-stretch: 96%;
+  --ly-scale: 1.04;
+}
+
+html[data-type="service"].dark {
+  --p-bg: #0e1513; --p-surface: #1c2a27; --p-ink: #e7eeeb; --p-muted: #93a29e;
+  --p-accent: #62c6b2; --p-accent-ink: #0e1513; --p-action: #62c6b2; --p-action-ink: #0e1513;
+  --p-inv-bg: #080c0b; --p-inv-surface: #151f1d; --p-inv-ink: #e7eeeb; --p-inv-muted: #93a29e;
+  --p-inv-accent: #62c6b2; --p-inv-accent-ink: #0e1513; --p-inv-action: #62c6b2; --p-inv-action-ink: #0e1513;
+}
+
+/* One screen is the least a section takes: on a short window it grows with its content. */
+@media (min-width: 1024px) {
+  html main > section.section, html footer.closing { display: flex; flex-direction: column; height: auto; min-height: calc(var(--h, 1) * 100svh); }
+  html main > section.section > .wrap, html footer.closing > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
+}
+
+/* The panels keep the screenshots' own ratio, so no side of a page is cropped. */
+#work .card > .panel { flex: none; height: auto; min-height: 0; aspect-ratio: 1400 / 897; }
+#platform .frame { background: var(--surface); }
+#platform .dg * { transition: none; }
+/* The diagram stays light in dark mode: some of the real logos in it are dark navy. */
+.dark #platform .frame { --bg: #f2f4f0; --surface: #e4ebe7; --ink: #13201c; --muted: #56635f; --accent: #0e4a43; --accent-ink: #f2f4f0; --line: #d2dad6; color: #13201c; }
+.dark #platform .dg { --dg-node: #fff; --dg-ink: #13201c; --dg-shadow: 0 1px 2px rgb(0 0 0 / .05), 0 8px 18px -12px rgb(0 0 0 / .22); }
+
+.theme-toggle {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 0; border-radius: var(--r-btn); background: none; color: var(--ink); cursor: pointer;
+}
+.theme-toggle:hover { background: var(--surface); }
+.theme-toggle svg { width: 20px; height: 20px; }
+.dark .theme-toggle__moon, html:not(.dark) .theme-toggle__sun { display: none; }
+
+.hero-card { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: var(--s-4); }
+.hero-card img { width: 72px; height: 72px; border-radius: var(--r-md); object-fit: cover; }
+
+/* Experience: the roles beside the tools they were done with. */
+.tool-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5) var(--s-3); margin: 0; padding: 0; list-style: none; }
+.tool-grid li { display: grid; justify-items: start; align-content: start; gap: var(--s-2); }
+.tool-grid .ic-tile { --tile-bg: #fff; }
+
+.steps-text { margin-top: var(--s-8); }
+.steps-text h3 { margin-bottom: var(--s-2); }
+
+#notes .link { justify-self: start; }
+
+/* The chart keeps its recent months in view when the screen is narrower than the year. */
+.activity { display: flex; justify-content: flex-end; margin-top: var(--s-7); padding: var(--s-5); border-radius: var(--r-lg); background: var(--surface); overflow: clip; }
+.activity img { display: block; flex: none; width: 100%; max-width: none; height: auto; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .activity { transition: translate .2s ease; }
+  .activity:hover { translate: 0 -2px; }
+}
+.dark .activity img { filter: invert(1) hue-rotate(180deg); }
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  #work .grid { row-gap: var(--s-5); }
+  #work .grid > .card { grid-column: 1 / -1; }
+  #work .card > .panel { aspect-ratio: 1400 / 500; }
+  #platform .frame { height: 420px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-5); }
+  .tool-panel { margin-top: var(--s-5); }
+  .tool-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); row-gap: var(--s-4); }
+  .tool-grid .t-label { font-size: 12px; }
+  .footer__legal { flex-direction: column; row-gap: var(--s-1); }
+  .activity img { width: auto; height: 240px; }
+}
+
+@media (max-width: 639px) {
+  #work .card > .panel { aspect-ratio: 1400 / 720; }
+  #experience { --hm: 2; }
+  #platform .frame { height: 400px; min-height: 0; aspect-ratio: auto; margin-top: var(--s-4); }
+  .tool-panel { margin-top: var(--s-5); }
+  .steps-text { row-gap: var(--s-5); }
+  .activity { padding: var(--s-4); }
+  .activity img { width: auto; height: 160px; }
+  .hero-card { grid-template-columns: 48px 1fr; }
+  .hero-card img { width: 48px; height: 48px; }
+}
+
+@media (max-width: 359px) {
+  .nav .nav__logo { font-size: 15px; }
+  .nav .nav__logo .mark { display: none; }
+  .tool-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
